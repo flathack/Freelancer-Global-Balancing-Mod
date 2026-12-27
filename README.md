@@ -7,3 +7,7 @@ mod-story = mit normaler Kampagne
 flmm = beides für den Freelancer Mod Manager
 
 Installation: Backup machen, dann DATA und EXE aus mod oder mod-story ins Freelancer Verzeichnis kopieren.
+
+Alle 61 Schiffsmodelle sind in OpenSP und Story bei Schiffshändlern eingetragen.
+Die [Händlerliste](docs/BALANCING.md#2-schiffshändler-in-sirius) enthält Standorte, Kauflevel und Hüllenpreise.
+Für ein Update auch DATA/COCKPITS kopieren. Großschiffe sind experimentell. Vor dem Kauf separat speichern, da enge Andockplätze und Sprungtore im Spiel noch nicht getestet sind.

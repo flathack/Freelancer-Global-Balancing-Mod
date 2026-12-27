@@ -48,55 +48,118 @@ Alle 4 House Heavy Fighters besitzen **6 Waffen-Mounts (Class 1–8)**, **1 HF-S
 
 ---
 
-## 2. Schiffshändler-Übersicht pro House (`market_ships.ini`)
+## 2. Schiffshändler in Sirius
 
-Jede Basis hält das Freelancer-Engine-Limit von **maximal 3 Schiffen pro ShipDealer-Raum** strikt ein:
+Die beiden Varianten bieten alle 61 Modelle aus `shiparch.ini` an. Mehrere Missionsschiffe verwenden dasselbe Modell. Für diese gibt es jeweils eine reguläre Spielerversion. Unverwundbarkeit, brennende Wracks und geskriptete Explosionen gehören nicht zum Kaufpaket.
 
-### Liberty
-- **Planet Manhattan (`Li01_01_base`):** Startracker (Lvl 1), Patriot (Lvl 4), Rhino (Lvl 6)
-- **Planet Pittsburgh (`Li01_02_base`):** Starflier (Lvl 0), Mule (Lvl 2), Hawk (Lvl 6)
-- **Battleship Missouri (`Li01_03_base`):** Patriot (Lvl 4), Defender (Lvl 10), Falcon (Lvl 13)
-- **Rochester Base (`Li01_13_base`):** Bloodhound (Lvl 2), Mule (Lvl 2), Dagger (Lvl 3)
-- **Buffalo Base (`Li01_12_base`):** Wolfhound (Lvl 7), Dromedary (Lvl 10), **Sabre VHF (Lvl 18)**
-- **Planet Los Angeles (`Li02_01_base`):** Patriot, Rhino, Hawk
-- **California Minor (`Li02_02_base`):** Startracker, Piranha (Lvl 3), Barracuda (Lvl 7)
-- **Battleship Yukon (`Li02_03_base`):** Patriot, Defender, Barracuda
-- **Alcatraz Depot (`Li02_06_base`):** Bloodhound, Mule, Stiletto (Lvl 8)
-- **Planet Denver (`Li03_01_base`) & Planet Houston (`Li04_01_base`):** Patriot, Rhino, Falcon
-- **Battleship Rio Grande (`Li03_02_base`):** Defender, **Hammerhead VHF (Lvl 16)**, Falcon
-- **Battleship Mississippi (`Li04_03_base`):** Defender, **Hammerhead VHF (Lvl 16)**, **Eagle VHF (Lvl 18)**
+### Neue Angebote
 
-### Bretonia
-- **Planet New London (`Br01_01_base`):** Startracker (Lvl 1), Cavalier (Lvl 4), Clydesdale (Lvl 6)
-- **Battleship Suffolk (`Br01_03_base`):** Cavalier (Lvl 4), Crusader (Lvl 10), Falcon (Lvl 13)
-- **Trafalgar Base (`Br01_08_base`):** Bloodhound (Lvl 2), Mule (Lvl 2), Legionnaire (Lvl 4)
-- **Sheffield Station (`Br02_03_base`):** Starflier (Lvl 0), Piranha (Lvl 3), Barracuda (Lvl 7)
-- **Planet Cambridge (`Br03_01_base`):** Cavalier, Clydesdale, Hawk (Lvl 6)
-- **Battleship Norfolk (`Br03_03_base`):** Cavalier, Crusader, Barracuda
-- **Planet Leeds (`Br04_01_base`):** Cavalier, Clydesdale, Falcon
-- **Battleship York (`Br04_03_base`) & Battleship Hood (`Br05_01_base`):** Crusader, **Hammerhead VHF (Lvl 16)**, Falcon / Cavalier
-- **Battleship Essex (`Br05_04_base`):** Crusader, **Hammerhead VHF (Lvl 16)**, **Eagle VHF (Lvl 18)**
-- **Arranmore Base (`Br05_05_base`):** Wolfhound (Lvl 7), Dromedary (Lvl 10), **Sabre VHF (Lvl 18)**
+Der Hüllenpreis ist in Credits angegeben. Die Ausrüstung des Pakets kommt hinzu. Die Originalnamen in den Infokarten bleiben erhalten. Die beiden Defender- und Drachenvarianten lassen sich an Standort und Preis unterscheiden.
 
-### Kusari
-- **Planet New Tokyo (`Ku01_01_base`):** Startracker (Lvl 1), Drake (Lvl 4), Drone (Lvl 6)
-- **Planet Junyo (`Ku02_04_base`):** Starflier (Lvl 0), Hawk (Lvl 6), Drone (Lvl 6)
-- **Battleship Myoko (`Ku02_02_base`):** Drake (Lvl 4), Dragon (Lvl 10), Barracuda (Lvl 7)
-- **Planet Kyushu (`Ku03_01_base`):** Drake, Hawk, Piranha (Lvl 3)
-- **Battleship Nagumo (`Ku03_03_base`):** Drake, Dragon, Falcon (Lvl 13)
-- **Planet Honshu (`Ku04_01_base`):** Drake, Drone, Falcon
-- **Battleship Matsumoto (`Ku05_01_base`):** Dragon, **Hammerhead VHF (Lvl 16)**, **Eagle VHF (Lvl 18)**
-- **Kyoto Base (`Ku06_01_base`):** Mule (Lvl 2), Stiletto (Lvl 8), **Sabre VHF (Lvl 18)**
+| Schiff | Händler | Level | Hüllenpreis | Hüllen-HP | Fracht |
+|---|---|---:|---:|---:|---:|
+| Reparaturschiff | Planet Pittsburgh (`Li01_02`) | 4 | 35.000 | 4.200 | 110 |
+| Defender (Juni) | Schlachtschiff Missouri (`Li01_03`) | 13 | 210.000 | 6.600 | 55 |
+| GBF (CSV) | Basis Rochester (`Li01_13`) | 2 | 21.000 | 2.200 | 65 |
+| Gepanzerter Transporter | California Minor (`Li02_02`) | 13 | 260.000 | 13.500 | 255 |
+| Liberty-Kreuzer | Schlachtschiff Yukon (`Li02_03`) | 24 | 1.900.000 | 37.000 | 180 |
+| Gefängnisschiff | Schlachtschiff Rio Grande (`Li03_02`) | 23 | 1.450.000 | 34.500 | 440 |
+| Liberty-Dreadnought | Planet Houston (`Li04_01`) | 32 | 4.800.000 | 68.000 | 260 |
+| Bretonianische Korvette | Schlachtschiff Suffolk (`Br01_03`) | 18 | 670.000 | 16.200 | 105 |
+| Ashcrofts Rettungskapsel | Basis Trafalgar (`Br01_08`) | 0 | 4.000 | 750 | 10 |
+| Bretonianischer Zerstörer | Schlachtschiff Norfolk (`Br03_03`) | 24 | 1.900.000 | 37.000 | 180 |
+| Bretonianisches Schlachtschiff | Planet Leeds (`Br04_01`) | 32 | 4.800.000 | 68.000 | 260 |
+| Transporter | Planet Leeds (`Br04_01`) | 14 | 330.000 | 12.000 | 365 |
+| Trägerraumschiff | Schlachtschiff Hood (`Br05_01`) | 9 | 125.000 | 8.200 | 265 |
+| Kusari-Korvette | Schlachtschiff Myoko (`Ku02_02`) | 18 | 670.000 | 16.600 | 100 |
+| Kusari-Zerstörer | Schlachtschiff Nagumo (`Ku03_03`) | 24 | 1.900.000 | 37.000 | 180 |
+| Kusari-Schlachtschiff | Planet Honshu (`Ku04_01`) | 32 | 4.800.000 | 68.000 | 260 |
+| Zug | Planet Honshu (`Ku04_01`) | 22 | 1.200.000 | 19.000 | 640 |
+| Drache (Blood Dragons) | Basis Kyoto (`Ku06_01`) | 13 | 210.000 | 6.500 | 60 |
+| Großer Transporter | Planet Hamburg (`Rh02_01`) | 18 | 650.000 | 16.500 | 495 |
+| Rheinwehr-Korvette | Schlachtschiff Westfalen (`Rh02_02`) | 18 | 670.000 | 16.000 | 110 |
+| Rheinwehr-Kreuzer | Schlachtschiff Westfalen (`Rh02_02`) | 24 | 1.900.000 | 37.000 | 180 |
+| Luxusliner | Planet Baden-Baden (`Rh03_02`) | 24 | 1.650.000 | 32.000 | 520 |
+| Rheinwehr-Schlachtschiff | Planet Holstein (`Rh04_01`) | 32 | 4.800.000 | 68.000 | 260 |
+| Anubis | Basis Mactan (`Iw03_02`) | 10 | 110.000 | 4.200 | 70 |
+| Panzertransporter ohne Ladebucht | Planet Curaçao (`Iw04_01`) | 12 | 205.000 | 14.600 | 170 |
+| Abbauschiff | Basis Freistadt (`Bw03_01`) | 24 | 1.800.000 | 34.000 | 680 |
+| Großer Zug | Planet Harris (`Bw10_01`) | 26 | 2.300.000 | 23.500 | 850 |
+| Nomaden-Korvette | Basis Leon (`Ew03_01`) | 25 | 1.500.000 | 23.500 | 105 |
+| Osiris | Freihafen 9 (`Ew04_01`) | 34 | 5.400.000 | 71.000 | 245 |
+| Jäger der Nomaden | Planet Malta (`Hi01_01`) | 22 | 610.000 | 14.000 | 50 |
+| Schlachtschiff der Nomaden | Planet Kreta (`Hi02_01`) | 36 | 6.800.000 | 80.000 | 225 |
 
-### Rheinland
-- **Planet New Berlin (`Rh01_01_base`):** Startracker (Lvl 1), Banshee (Lvl 4), Humpback (Lvl 6)
-- **Planet Hamburg (`Rh02_01_base`):** Starflier (Lvl 0), Hawk (Lvl 6), Humpback (Lvl 6)
-- **Battleship Westfalen (`Rh02_02_base`):** Banshee (Lvl 4), Valkyrie (Lvl 10), Falcon (Lvl 13)
-- **Planet Stuttgart (`Rh03_01_base`):** Banshee, Humpback, Barracuda (Lvl 7)
-- **Planet Baden-Baden (`Rh03_02_base`):** Hawk, Falcon, **Hammerhead VHF (Lvl 16)**
-- **Mainz / Frankfurt (`Rh04_01_base`):** Valkyrie (Lvl 10), Humpback (Lvl 6), **Eagle VHF (Lvl 18)**
-- **Bruchsal Base (`Rh04_05_base`):** Bloodhound (Lvl 2), Mule (Lvl 2), Stiletto (Lvl 8)
-- **Vogtland Base (`Rh05_04_base`):** Stiletto (Lvl 8), Dromedary (Lvl 10), **Sabre VHF (Lvl 18)**
+Der Orden verkauft den Anubis in der Kampagne weiter zum Sonderpreis. Auf Mactan gibt es ihn mit regulärem Schild. Der Verkauf von Osiris und Nomadenschiffen stellt geborgene Schiffe im Grenzgebiet dar. Der Zugang zu einer Basis hängt weiterhin vom Ruf und in der Kampagne vom Storyfortschritt ab.
+
+Die neuen Modelle verwenden das Liberty-Cockpit und eigene Außenkameraabstände. Nur Junis Defender, der Drache der Blood Dragons und das GBF haben unter den 30 neuen Spielerversionen einen Schildanschluss. Die übrigen setzen auf ihre Hülle. Die Rettungskapsel ist unbewaffnet. Arbeits- und Passagierschiffe nutzen normalen Frachtraum und haben keine neuen Spezialfunktionen.
+
+**Großschiffe sind experimentell.** Die Originalmodelle und Kollisionskörper behalten ihre Größe. Die Spielerfassungen verwenden normale Andockplätze. An Stationen, Sprungtoren und in Storysequenzen kann es zu Kollisionen oder eingeschränkter Sicht kommen. Vor dem Kauf separat speichern. Für die Kampagne empfehlen sich Jäger oder normale Frachter.
+
+### Alle Händler
+
+Die Zahl in Klammern ist das Kauflevel. Jeder Händler führt höchstens drei Schiffe. Die Osiris hat je nach Storyphase unterschiedliche Standorte.
+
+| Basis-ID | Händler | Angebot (Level) |
+|---|---|---|
+| `Li01_01` | Planet Manhattan | Startracker (1), Patriot (4), Nashorn (6) |
+| `Li01_02` | Planet Pittsburgh | Starflier (0), Muli (2), Reparaturschiff (4) |
+| `Li01_03` | Schlachtschiff Missouri | Patriot (4), Defender (Juni) (13), Falke (13) |
+| `Li01_13` | Basis Rochester | GBF (CSV) (2), Muli (2), Dagger (3) |
+| `Li01_12` | Basis Buffalo | Wolfshund (7), Dromedar (10), Sabre (18) |
+| `Li01_15` | Schlachtschiff Osiris | Anubis (10) |
+| `Li02_01` | Planet Los Angeles | Patriot (4), Nashorn (6), Habicht (6) |
+| `Li02_02` | California Minor | Gepanzerter Transporter (13), Piranha (3), Barracuda (7) |
+| `Li02_03` | Schlachtschiff Yukon | Patriot (4), Defender (10), Liberty-Kreuzer (24) |
+| `Li02_06` | Alcatraz-Depot | Bluthund (2), Muli (2), Stiletto (8) |
+| `Li03_01` | Planet Denver | Patriot (4), Nashorn (6), Falke (13) |
+| `Li03_02` | Schlachtschiff Rio Grande | Defender (10), Hammerhead (16), Gefängnisschiff (23) |
+| `Li04_01` | Planet Houston | Liberty-Dreadnought (32), Nashorn (6), Falke (13) |
+| `Li04_03` | Schlachtschiff Mississippi | Defender (10), Hammerhead (16), Adler (18) |
+| `Li04_06` | Schlachtschiff Osiris | Anubis (10) |
+| `Br01_01` | Planet New London | Startracker (1), Cavalier (4), Clydesdale (6) |
+| `Br01_03` | Schlachtschiff Suffolk | Cavalier (4), Crusader (10), Bretonianische Korvette (18) |
+| `Br01_08` | Basis Trafalgar | Ashcrofts Rettungskapsel (0), Muli (2), Legionär (4) |
+| `Br02_03` | Station Sheffield | Starflier (0), Piranha (3), Barracuda (7) |
+| `Br03_01` | Planet Cambridge | Cavalier (4), Clydesdale (6), Habicht (6) |
+| `Br03_03` | Schlachtschiff Norfolk | Cavalier (4), Crusader (10), Bretonianischer Zerstörer (24) |
+| `Br04_01` | Planet Leeds | Bretonianisches Schlachtschiff (32), Transporter (14), Falke (13) |
+| `Br04_03` | Schlachtschiff York | Crusader (10), Hammerhead (16), Falke (13) |
+| `Br05_01` | Schlachtschiff Hood | Trägerraumschiff (9), Crusader (10), Hammerhead (16) |
+| `Br05_04` | Schlachtschiff Essex | Crusader (10), Hammerhead (16), Adler (18) |
+| `Br05_05` | Basis Arranmore | Wolfshund (7), Dromedar (10), Sabre (18) |
+| `Ku01_01` | Planet Neu-Tokio | Startracker (1), Ratte (4), Drohne (6) |
+| `Ku02_04` | Planet Junyo | Starflier (0), Habicht (6), Drohne (6) |
+| `Ku02_02` | Schlachtschiff Myoko | Kusari-Korvette (18), Drache (10), Barracuda (7) |
+| `Ku03_01` | Planet Kyushu | Ratte (4), Habicht (6), Piranha (3) |
+| `Ku03_03` | Schlachtschiff Nagumo | Kusari-Zerstörer (24), Drache (10), Falke (13) |
+| `Ku04_01` | Planet Honshu | Kusari-Schlachtschiff (32), Zug (22), Falke (13) |
+| `Ku05_01` | Schlachtschiff Matsumoto | Drache (10), Hammerhead (16), Adler (18) |
+| `Ku06_01` | Basis Kyoto | Drache (Blood Dragons) (13), Stiletto (8), Sabre (18) |
+| `Rh01_01` | Planet Neu-Berlin | Startracker (1), Erlkönig (4), Buckelwal (6) |
+| `Rh02_01` | Planet Hamburg | Starflier (0), Habicht (6), Großer Transporter (18) |
+| `Rh02_02` | Schlachtschiff Westfalen | Rheinwehr-Korvette (18), Walküre (10), Rheinwehr-Kreuzer (24) |
+| `Rh02_07` | Schlachtschiff Osiris | Anubis (10) |
+| `Rh03_01` | Planet Stuttgart | Erlkönig (4), Buckelwal (6), Barracuda (7) |
+| `Rh03_02` | Planet Baden-Baden | Luxusliner (24), Falke (13), Hammerhead (16) |
+| `Rh04_01` | Planet Holstein | Walküre (10), Rheinwehr-Schlachtschiff (32), Adler (18) |
+| `Rh04_05` | Basis Bruchsal | Bluthund (2), Muli (2), Stiletto (8) |
+| `Rh05_04` | Basis Vogtland | Stiletto (8), Dromedar (10), Sabre (18) |
+| `Iw02_03` | Schlachtschiff Osiris | Anubis (10), Wolfshund (7) |
+| `Iw03_02` | Basis Mactan | Dagger (3), Anubis (10), Dromedar (10) |
+| `Iw04_01` | Planet Curaçao | Panzertransporter ohne Ladebucht (12), Barracuda (7), Hammerhead (16) |
+| `Iw04_02` | Basis Montezuma | Bluthund (2), Wolfshund (7), Dromedar (10) |
+| `Bw02_01` | Basis Cadiz | Legionär (4), Zenturion (13), Dromedar (10) |
+| `Bw03_01` | Basis Freistadt | Barracuda (7), Abbauschiff (24), Hammerhead (16) |
+| `Bw06_01` | Planet Kurilen | Habicht (6), Falke (13), Adler (18) |
+| `Bw10_01` | Planet Harris | Buckelwal (6), Großer Zug (26), Hammerhead (16) |
+| `Ew03_01` | Basis Leon | Zenturion (13), Titan (20), Nomaden-Korvette (25) |
+| `Ew04_01` | Freihafen 9 | Osiris (34), Dromedar (10), Adler (18) |
+| `Hi01_01` | Planet Malta | Jäger der Nomaden (22), Dromedar (10), Sabre (18) |
+| `Hi02_01` | Planet Kreta | Zenturion (13), Titan (20), Schlachtschiff der Nomaden (36) |
+| `St01_01` | Planet Toledo | Anubis (10) |
+| `St01_02` | Schlachtschiff Osiris | Anubis (10) |
+| `St02_01` | Schlachtschiff Osiris | Anubis (10) |
 
 ---
 
