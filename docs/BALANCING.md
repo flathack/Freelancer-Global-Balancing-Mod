@@ -213,3 +213,30 @@ Stärke der NPC-Jäger, die entlang der Kampagne im All spawnen (Durchschnitt ü
 Die Kurve steigt weiterhin mit der Kampagne. Am Anfang ist es etwas leichter, gegen Ende etwas schwerer. Das passt dazu, dass die Spielerschiffe im Mod am Ende stärker sind (z. B. Falcon mit Class 9).
 
 Story-Gegner behalten ihre Original-Hüllenpunkte. Ihr Schaden ändert sich mit den umgestuften Fraktionswaffen: Liberty Navy +20–26 % (M3, M4, M11), Blood Dragons und Kusari Navy −26–40 % (M8, M9), Rheinland −3–21 %.
+
+## 5. Zufallsmissionen und Bezahlung
+
+In beiden Varianten haben 161 Basen in 43 Systemen aktive Missionsangebote. Die 238 Einträge vom Typ `DestroyMission` legen Auftraggeber, Schwierigkeitsbereiche und Gewichte fest. Unter diesem Sammelbegriff verzweigen die HD-Skripte unter anderem in Kämpfe gegen Staffeln, die Jagd auf ein bestimmtes Schiff, Angriffe auf Anlagen sowie die Bergung oder Vernichtung von Missionsfracht. Welche Ziele tatsächlich erscheinen, hängt unter anderem von den verfügbaren Gegnern und Missionszonen ab. Primus und Gammu bleiben reine Versorgungsstopps ohne Aufträge.
+
+### Grundvergütung
+
+Die Werte sind gerundete Eckpunkte aus den aktiven Auftragsbereichen in `mbases.ini` und der Auszahlungstabelle `diff2money.ini`. Sie geben die Spanne über die jeweiligen Basen an. Einzelne Terminals decken nur einen Teil davon ab. Beute, Reparaturen, Munition und Rangbeschränkungen sind nicht eingerechnet.
+
+| Gebiet | OpenSP (Credits) | Story, freie Aufträge (Credits) |
+|---|---:|---:|
+| Liberty | 2.200–22.093 | 1.800–4.792 |
+| Bretonia | 2.200–22.093 | 3.219–9.001 |
+| Kusari | 2.200–22.093 | 5.887–22.093 |
+| Rheinland | 2.200–22.093 | 11.201–35.356 |
+
+In OpenSP reichen reguläre Aufträge in den vier Hauptsystemen von 2.200 bis 3.919 Credits. Einzelne Piratenbasen bieten bis zu 4.792 Credits. Im äußeren House-Gebiet reichen reguläre Angebote bis 17.551 Credits.
+
+### Endgame-Aufträge
+
+In OpenSP und Story bleiben die ersten 16 Stützpunkte der HD-Auszahlungstabelle bis einschließlich Schwierigkeit 11,1019 unverändert. Danach steigt der Zuschlag an den folgenden fünf Stützpunkten von 3 über 6, 9 und 12 auf 15 Prozent. Für alle höheren Stützpunkte gilt ebenfalls ein Zuschlag von 15 Prozent. Die festen Zahlungen der Kampagnenmissionen bleiben unverändert.
+
+Auf Malta und Kreta steigt die höchste tabellarische Grundvergütung von 146.192 auf 168.121 Credits. Beim maximalen Betrag wären für die Hülle eines House-Schlachtschiffs zu 4,8 Millionen Credits 29 Aufträge nötig, für das Nomaden-Schlachtschiff zu 6,8 Millionen Credits 41. Diese Rechnung berücksichtigt weder Betriebskosten noch andere Einnahmen.
+
+### Bonusbeute
+
+Für die Waffen der vier Houses gelten in `rmlootinfo.ini` dieselben Klassen und Gesamtgewichte. Klasse 2 gilt im Bereich 0–21, Klasse 4 bei 11–31, Klasse 6 bei 31–51 und Klasse 8 bei 51–100. Pro Klasse teilen sich die zwei Waffenserien das Gewicht 5 im Verhältnis 3 zu 2. Die Gewichte sind relativ zu den übrigen zulässigen Einträgen und keine garantierten Prozentchancen. Die Bereiche der Beutetabelle sind keine Spielerlevel.
