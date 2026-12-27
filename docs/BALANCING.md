@@ -127,11 +127,11 @@ Stärke der NPC-Jäger, die entlang der Kampagne im All spawnen (Durchschnitt ü
 | Phase | Systeme | NPC-Stufen | Vanilla | Story-Variante |
 | :--- | :--- | :--- | :--- | :--- |
 | M1–M2 | Li01, Li03 | d1–d4 | 2.442 / 744 | 2.049 / 533 |
-| M3–M4 | Li02, Li04, Iw03 | d2–d7 | 3.020 / 979 | 2.592 / 699 |
+| M3–M4 | Li02, Li04, Iw03 | d2–d7 | 3.020 / 979 | 2.592 / 696 |
 | M5–M6 | Br03–Br05, Bw01 | d5–d8 | 4.575 / 1.434 | 4.493 / 1.356 |
-| M7 | Bw08–Bw10 | d9–d13 | 7.795 / 2.540 | 8.399 / 3.055 |
-| M8–M9 | Ku01, Ku04, Ku06 | d7–d10 | 6.079 / 1.742 | 6.220 / 1.903 |
-| M10 | Rh01, Rh02, Rh04, Bw05 | d10–d13 | 8.578 / 2.673 | 9.182 / 3.448 |
+| M7 | Bw08–Bw10 | d9–d13 | 7.795 / 2.540 | 8.399 / 2.874 |
+| M8–M9 | Ku01, Ku04, Ku06 | d7–d10 | 6.079 / 1.742 | 6.220 / 1.898 |
+| M10 | Rh01, Rh02, Rh04, Bw05 | d10–d13 | 8.578 / 2.673 | 9.182 / 2.975 |
 
 Die Kurve steigt weiterhin mit der Kampagne. Am Anfang ist es etwas leichter, gegen Ende etwas schwerer. Das passt dazu, dass die Spielerschiffe im Mod am Ende stärker sind (z. B. Falcon mit Class 9).
 
