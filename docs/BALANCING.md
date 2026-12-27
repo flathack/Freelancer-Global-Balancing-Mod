@@ -85,18 +85,27 @@ Der Hüllenpreis ist in Credits angegeben. Die Ausrüstung des Pakets kommt hinz
 | Panzertransporter ohne Ladebucht | Planet Curaçao (`Iw04_01`) | 12 | 205.000 | 14.600 | 170 |
 | Abbauschiff | Basis Freistadt (`Bw03_01`) | 24 | 1.800.000 | 34.000 | 680 |
 | Großer Zug | Planet Harris (`Bw10_01`) | 26 | 2.300.000 | 23.500 | 850 |
-| Nomaden-Korvette | Basis Leon (`Ew03_01`) | 25 | 1.500.000 | 23.500 | 105 |
+| Nomaden-Korvette | Planet Gammu (`Ew06_02`) | 25 | 1.500.000 | 23.500 | 105 |
 | Osiris | Freihafen 9 (`Ew04_01`) | 34 | 5.400.000 | 71.000 | 245 |
-| Jäger der Nomaden | Planet Malta (`Hi01_01`) | 22 | 610.000 | 14.000 | 50 |
-| Schlachtschiff der Nomaden | Planet Kreta (`Hi02_01`) | 36 | 6.800.000 | 80.000 | 225 |
+| Jäger der Nomaden | Planet Gammu (`Ew06_02`) | 22 | 610.000 | 14.000 | 50 |
+| Schlachtschiff der Nomaden | Planet Gammu (`Ew06_02`) | 36 | 6.800.000 | 80.000 | 225 |
 
-Der Orden verkauft den Anubis in der Kampagne weiter zum Sonderpreis. Auf Mactan gibt es ihn mit regulärem Schild. Der Verkauf von Osiris und Nomadenschiffen stellt geborgene Schiffe im Grenzgebiet dar. Der Zugang zu einer Basis hängt weiterhin vom Ruf und in der Kampagne vom Storyfortschritt ab.
+Der Orden verkauft den Anubis in der Kampagne weiter zum Sonderpreis. Auf Mactan gibt es ihn mit regulärem Schild. Die drei Nomadenschiffe verkauft ausschließlich der Roboterhändler am Landeplatz von Planet Gammu. Das unbekannte System Ew06 erreicht man über das Sprungloch im System Omikron Gamma (Hi02). Der Zugang zu einer Basis hängt weiterhin vom Ruf und in der Kampagne vom Storyfortschritt ab.
 
 Die neuen Modelle verwenden das Liberty-Cockpit und eigene Außenkameraabstände. Nur Junis Defender, der Drache der Blood Dragons und das GBF haben unter den 30 neuen Spielerversionen einen Schildanschluss. Die übrigen setzen auf ihre Hülle. Die Rettungskapsel ist unbewaffnet. Arbeits- und Passagierschiffe nutzen normalen Frachtraum und haben keine neuen Spezialfunktionen.
 
 **Großschiffe sind experimentell.** Die Originalmodelle und Kollisionskörper behalten ihre Größe. Die Spielerfassungen verwenden normale Andockplätze. An Stationen, Sprungtoren und in Storysequenzen kann es zu Kollisionen oder eingeschränkter Sicht kommen. Vor dem Kauf separat speichern. Für die Kampagne empfehlen sich Jäger oder normale Frachter.
 
-### Alle Händler
+### Ausrüstung im unbekannten System Ew06
+
+Auf beiden Planeten gibt es Nanobots, Schildbatterien, Nachbrenner, Gegenmaßnahmen und 31 Munitionstypen zum regulären Preis. Für den Kauf gilt das jeweilige Ausrüstungslevel, ohne zusätzliche Rufanforderung.
+
+- **Primus (`Ew06_01`)** bietet im Ausrüstungsraum Zoner- und Zivilwaffen, Molekularschilde bis Klasse 9 für schwere Jäger, Raketenwerfer und Minenleger an.
+- **Gammu (`Ew06_02`)** führt am Landeplatz GMG-Waffen und Geschütztürme bis Klasse 9, Positronschilde bis Klasse 10 für schwere Jäger, Raketenwerfer, Reiseflugunterbrecher und Torpedowerfer. Nomadenwaffen sind nicht einzeln im Handel erhältlich.
+
+Beide Händler führen Schilde bis Klasse 7 für leichte Jäger und bis Klasse 8 für Frachter.
+
+### Alle Schiffshändler
 
 Die Zahl in Klammern ist das Kauflevel. Jeder Händler führt höchstens drei Schiffe. Die Osiris hat je nach Storyphase unterschiedliche Standorte.
 
@@ -153,10 +162,11 @@ Die Zahl in Klammern ist das Kauflevel. Jeder Händler führt höchstens drei Sc
 | `Bw03_01` | Basis Freistadt | Barracuda (7), Abbauschiff (24), Hammerhead (16) |
 | `Bw06_01` | Planet Kurilen | Habicht (6), Falke (13), Adler (18) |
 | `Bw10_01` | Planet Harris | Buckelwal (6), Großer Zug (26), Hammerhead (16) |
-| `Ew03_01` | Basis Leon | Zenturion (13), Titan (20), Nomaden-Korvette (25) |
+| `Ew03_01` | Basis Leon | Zenturion (13), Titan (20) |
 | `Ew04_01` | Freihafen 9 | Osiris (34), Dromedar (10), Adler (18) |
-| `Hi01_01` | Planet Malta | Jäger der Nomaden (22), Dromedar (10), Sabre (18) |
-| `Hi02_01` | Planet Kreta | Zenturion (13), Titan (20), Schlachtschiff der Nomaden (36) |
+| `Ew06_02` | Planet Gammu | Jäger der Nomaden (22), Nomaden-Korvette (25), Schlachtschiff der Nomaden (36) |
+| `Hi01_01` | Planet Malta | Stiletto (8), Dromedar (10), Sabre (18) |
+| `Hi02_01` | Planet Kreta | Zenturion (13), Titan (20) |
 | `St01_01` | Planet Toledo | Anubis (10) |
 | `St01_02` | Schlachtschiff Osiris | Anubis (10) |
 | `St02_01` | Schlachtschiff Osiris | Anubis (10) |
@@ -183,7 +193,7 @@ Alle skalierten Waffen nutzen die originale geometrische Schadens- und Energieku
 
 ## 4. Story-Variante (`mod-story/`)
 
-Die Story-Variante übernimmt Schiffe, Waffen, Händler, NPC-Ausrüstung, Beute und Handel aus OpenSP. Unverändert wie in Vanilla bleiben die NPC-Stufen der Zonen (`DATA/UNIVERSE/SYSTEMS`), die Bar-Missionen (`mbases.ini`), die Sprungtor-Sperren (`initialworld.ini`) und der Kampagnenstart (`EXE/newplayer.fl`).
+Die Story-Variante übernimmt Schiffe, Waffen, Händler, NPC-Ausrüstung, Beute und Handel aus OpenSP. Unverändert wie in Vanilla bleiben die NPC-Stufen der Zonen (`DATA/UNIVERSE/SYSTEMS`), die Bar-Missionen, die Sprungtor-Sperren (`initialworld.ini`) und der Kampagnenstart (`EXE/newplayer.fl`). In der Story-Fassung ändert `mbases.ini` nur die Rolle eines Roboters auf Gammu vom Bargast zum Schiffshändler.
 
 Stärke der NPC-Jäger, die entlang der Kampagne im All spawnen (Durchschnitt über alle Zonen-Begegnungen, Hülle+Schild / Schaden pro Sekunde):
 
