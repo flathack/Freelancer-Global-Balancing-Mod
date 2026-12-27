@@ -1,6 +1,6 @@
 # Freelancer Global Balancing Mod
 
-[English](README.en.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0)
+[English](README.en.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0) · [ModDB](https://www.moddb.com/mods/freelancer-global-balancing-mod) · [Nexus Mods](https://www.nexusmods.com/freelancer/mods/39)
 
 Für **Freelancer HD Edition**. Wenn du zum ersten Mal spielst, wähle **Story-Manual.zip**. Damit spielst du die Kampagne ohne Mod Manager. Für freies Spiel mit vier Startwelten zur Auswahl nimm **OpenSP-Manual.zip**.
 

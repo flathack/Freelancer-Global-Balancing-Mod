@@ -1,6 +1,6 @@
 # Freelancer Global Balancing Mod
 
-[Deutsch](README.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0)
+[Deutsch](README.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0) · [ModDB](https://www.moddb.com/mods/freelancer-global-balancing-mod) · [Nexus Mods](https://www.nexusmods.com/freelancer/mods/39)
 
 Requires **Freelancer HD Edition**. First time playing? Choose **Story-Manual.zip** for the campaign without a mod manager. Choose **OpenSP-Manual.zip** for free play with a choice of four starting planets.
 
