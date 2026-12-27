@@ -96,6 +96,10 @@ Die neuen Modelle verwenden das Liberty-Cockpit und eigene Außenkameraabstände
 
 **Großschiffe sind experimentell.** Die Originalmodelle und Kollisionskörper behalten ihre Größe. Die Spielerfassungen verwenden normale Andockplätze. An Stationen, Sprungtoren und in Storysequenzen kann es zu Kollisionen oder eingeschränkter Sicht kommen. Vor dem Kauf separat speichern. Für die Kampagne empfehlen sich Jäger oder normale Frachter.
 
+### Munition nachkaufen
+
+An allen 178 Ausrüstungshändlern liegt das Kauflevel für Munition höchstens auf dem niedrigsten Kauflevel des passenden, im Handel erhältlichen Werfers. Wer beispielsweise ab Level 11 den schweren Torpedowerfer kauft, kann auch auf Gammu ab Level 11 nachladen. Der Werfer selbst bleibt dort bis Level 30 gesperrt.
+
 ### Ausrüstung im unbekannten System Ew06
 
 Auf beiden Planeten gibt es Nanobots, Schildbatterien, Nachbrenner, Gegenmaßnahmen und 31 Munitionstypen zum regulären Preis. Für den Kauf gilt das jeweilige Ausrüstungslevel, ohne zusätzliche Rufanforderung.
