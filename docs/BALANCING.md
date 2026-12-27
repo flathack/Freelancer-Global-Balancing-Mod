@@ -197,9 +197,9 @@ Alle skalierten Waffen nutzen die originale geometrische Schadens- und Energieku
 
 ## 4. Story-Variante (`mod-story/`)
 
-Die Story-Variante übernimmt Schiffe, Waffen, Händler, NPC-Ausrüstung, Beute und Handel aus OpenSP. Unverändert wie in Vanilla bleiben die NPC-Stufen der Zonen (`DATA/UNIVERSE/SYSTEMS`), die Bar-Missionen, die Sprungtor-Sperren (`initialworld.ini`) und der Kampagnenstart (`EXE/newplayer.fl`). In der Story-Fassung ändert `mbases.ini` nur die Rolle eines Roboters auf Gammu vom Bargast zum Schiffshändler.
+Die Story-Variante übernimmt Schiffe, Waffen, Händler, NPC-Ausrüstung, Beute und Handel aus OpenSP. Abgesehen von den in Abschnitt 6 beschriebenen Wachen und Patrouillen bleiben die ursprünglichen NPC-Stufen der Zonen erhalten. Unverändert bleiben auch die Bar-Missionen, die Sprungtor-Sperren (`initialworld.ini`) und der Kampagnenstart (`EXE/newplayer.fl`). In der Story-Fassung ändert `mbases.ini` nur die Rolle eines Roboters auf Gammu vom Bargast zum Schiffshändler.
 
-Stärke der NPC-Jäger, die entlang der Kampagne im All spawnen (Durchschnitt über alle Zonen-Begegnungen, Hülle+Schild / Schaden pro Sekunde):
+Referenzwerte der NPC-Jäger vor der Verstärkung der Kernwelten (Hülle und Schild / Schaden pro Sekunde). Die zusätzlichen Wachverbände und geänderten Patrouillen sind in diesen Durchschnittswerten nicht enthalten.
 
 | Phase | Systeme | NPC-Stufen | Vanilla | Story-Variante |
 | :--- | :--- | :--- | :--- | :--- |
@@ -240,3 +240,32 @@ Auf Malta und Kreta steigt die höchste tabellarische Grundvergütung von 146.19
 ### Bonusbeute
 
 Für die Waffen der vier Houses gelten in `rmlootinfo.ini` dieselben Klassen und Gesamtgewichte. Klasse 2 gilt im Bereich 0–21, Klasse 4 bei 11–31, Klasse 6 bei 31–51 und Klasse 8 bei 51–100. Pro Klasse teilen sich die zwei Waffenserien das Gewicht 5 im Verhältnis 3 zu 2. Die Gewichte sind relativ zu den übrigen zulässigen Einträgen und keine garantierten Prozentchancen. Die Bereiche der Beutetabelle sind keine Spielerlevel.
+
+## 6. Verteidigung der Kernwelten
+
+In OpenSP und Story können Marineverbände auf zwölf bestehenden Patrouillenrouten mit insgesamt 22 Abschnitten erscheinen. Auf diesen Routen teilen sich Jägerpatrouillen der Stufe d10 und Marineverbände das bisherige Begegnungsgewicht von 0,33 (0,19 und 0,14). Der Wiederbesiedlungstimer sinkt von 90 auf 60 Sekunden. Eine Route ist keine Garantie, dass dort jederzeit ein Großschiff anzutreffen ist.
+
+Jeder Marineverband besteht aus einem Führungsschiff und zwei Jägern der nächstniedrigeren Stufe. Die folgenden Routenbezeichnungen entsprechen den Einträgen in den Systemdateien. Auch auf Polizeirouten gehören die Großschiffe zur jeweiligen Marine.
+
+| System | Korvette / leichter Kreuzer | Kreuzer / Zerstörer | Schlachtschiff |
+|---|---|---|---|
+| New York | navy2 | police3 | police2 |
+| New London | navy4 | navy7 | navy8 |
+| New Tokyo | navy1 | police6 | police4 |
+| New Berlin | police2 | police6 | police1 |
+
+Zusätzlich können in zwölf Zonen lokale Wachverbände erscheinen. Sie starten im freien Raum, damit Großschiffe nicht aus Stationshangars kommen. Die normale Zivilbevölkerung und die bisherigen Verteidiger bleiben in den Begegnungslisten.
+
+- **Manhattan, New London, New Tokyo und New Berlin** erhalten Polizeistaffeln auf d11 mit zwei d10-Begleitern und Kreuzer- oder Zerstörerverbände auf d14. Die Bevölkerungsdichte steigt von 12 auf 16, die maximale Gefechtsgröße von 8 auf 12.
+- **Norfolk/Missouri, Suffolk, Yokohama und Dortmund** erhalten zusätzliche Marinestaffeln auf d12 und mobile Schlachtschiffverbände auf d15.
+- **Rio Grande (Colorado), York (Leeds), Myoko (Shikoku) und Westfalen (Hamburg)** erhalten zusätzliche Marinestaffeln und leichte Marineverbände auf d12.
+
+| Führungsschiff | Stufe | Hüllenpunkte | Rechnerischer Hüllenschaden/s | Geschossreichweite |
+|---|---|---:|---:|---:|
+| Korvette, in Liberty leichter Kreuzer | d12 | 22.000 | 4.200 | 1.320 m |
+| Kreuzer, in Bretonia und Kusari Zerstörer | d14 | 76.000 | 8.400 | 1.620 m |
+| Schlachtschiff, in Liberty Dreadnought | d15 | 142.000 | 13.500 | 1.860 m |
+
+Der Schaden ist die Summe aller Geschütze bei Dauerfeuer ohne Begleitung. Schusswinkel, Trefferquote und Feuerpausen der KI reduzieren den tatsächlichen Schaden. Die neuen Geschütze sind nicht als Beute verfügbar. Die Werte gelten nur für die neuen mobilen NPCs. Andockbare Schlachtschiffe, Spielerschiffe und geskriptete Missionsschiffe behalten ihre bisherigen Werte.
+
+Die Fraktionsbeziehungen entscheiden über Feindseligkeit. Die Patrouillen greifen daher auch feindliche NPCs an. Story-Skripte können die zufällige Bevölkerung zeitweise abschalten. Die Häufigkeit der Begegnungen und das Verhalten an den Andockringen sind im Spiel noch zu prüfen.

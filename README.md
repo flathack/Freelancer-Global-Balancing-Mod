@@ -13,3 +13,5 @@ Beim Wechsel von OpenSP zur Story zuerst das Backup wiederherstellen und danach 
 Alle 61 Schiffsmodelle sind in OpenSP und Story bei Schiffshändlern eingetragen.
 Die [Händlerliste](docs/BALANCING.md#2-schiffshändler-in-sirius) enthält Standorte, Kauflevel und Hüllenpreise.
 Nomadenschiffe gibt es ausschließlich auf Planet Gammu (Ew06). Beim Update den kompletten DATA-Ordner der gewählten Variante übernehmen. Großschiffe sind experimentell. Vor dem Kauf separat speichern, da enge Andockplätze und Sprungtore im Spiel noch nicht getestet sind.
+
+[Marinepatrouillen und Polizeiverstärkung](docs/BALANCING.md#6-verteidigung-der-kernwelten) schützen die vier Hauptwelten und wichtige Militärstandorte. Bei einem Update auch DATA/MISSIONS/ENCOUNTERS und die Systemdateien der gewählten Variante übernehmen.
