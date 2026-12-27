@@ -11,6 +11,16 @@
 			https://github.com/flathack/Freelancer-Global-Balancing-Mod
 		</modurl>
 		<description>
+Story - Kampagne ab Mission 1 / Campaign from Mission 1
+
+DE - Nur fuer Freelancer HD Edition. Spiel schliessen, HD-Pfad pruefen und Spielordner sowie Spielstaende sichern. Nur eine Variante aktivieren (Activate). Neues Spiel starten. Vor einem Wechsel Deactivate waehlen. Keine manuelle Installation darueber kopieren.
+Hilfe: https://github.com/flathack/Freelancer-Global-Balancing-Mod/blob/main/docs/START-DE.md
+
+EN - Requires Freelancer HD Edition. Close the game, check the HD path and back up your game and saves. Activate only one version. Start a new game. Select Deactivate before switching. Do not mix with manual installation.
+Help: https://github.com/flathack/Freelancer-Global-Balancing-Mod/blob/main/docs/START-EN.md
+
+Four balanced Houses, 61 ships for sale and reinforced navy patrols. Save separately before buying experimental capital ships.
+
 Story-Variante: spielbare Einzelspieler-Kampagne mit gleichwertiger Ausruestung in allen 4 Houses (Liberty, Bretonia, Kusari, Rheinland):
 - Gleiches Power-Level pro Schiffsklasse (Leichte Jaeger Class 6, Frachter Class 7 / 225-240 Fracht, Schwere Jaeger Class 8) mit individuellem House-Charakter + Zivil/BH/Piraten/VHF-Schiffe in jedem House.
 - Waffen (Class 1-9) &amp; Schilde (Class 1-8) lokal in jedem House verfuegbar.

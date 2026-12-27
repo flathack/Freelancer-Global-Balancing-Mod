@@ -1,17 +1,30 @@
-FL Global Balancing Mod
+# Freelancer Global Balancing Mod
 
-Mod für Freelancer HD Edition. Macht Liberty, Bretonia, Kusari und Rheinland etwa gleich stark.
+[English](README.en.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0)
 
-mod = OpenSP, freies Spiel ohne Kampagne
-mod-story = mit normaler Kampagne
-flmm = beides für den Freelancer Mod Manager
+Für **Freelancer HD Edition**. Wenn du zum ersten Mal spielst, wähle **Story-Manual.zip**. Damit spielst du die Kampagne ohne Mod Manager. Für freies Spiel mit vier Startwelten zur Auswahl nimm **OpenSP-Manual.zip**.
 
-Vor der manuellen Installation die unveränderte HD-Installation sichern. DATA und EXE aus genau einer Variante ins Freelancer-Verzeichnis kopieren und die Ordner zusammenführen.
+[Installation, Einstieg und häufige Fragen](docs/START-DE.md) · [Anleitung als TXT](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/HIER_ZUERST_LESEN.txt)
 
-Beim Wechsel von OpenSP zur Story zuerst das Backup wiederherstellen und danach die Story-Variante installieren. Beim bloßen Überkopieren bleiben sonst der freie Spielstart, die geöffneten Tore und die OpenSP-Systemzonen aktiv. Mit FLMM zuerst die bisherige Variante deaktivieren. Nach einem Variantenwechsel ein neues Spiel starten.
+Wähle **ein Paket** aus der Tabelle. Die „Source code“-Archive kannst du überspringen.
 
-Alle 61 Schiffsmodelle sind in OpenSP und Story bei Schiffshändlern eingetragen.
-Die [Händlerliste](docs/BALANCING.md#2-schiffshändler-in-sirius) enthält Standorte, Kauflevel und Hüllenpreise.
-Nomadenschiffe gibt es ausschließlich auf Planet Gammu (Ew06). Beim Update den kompletten DATA-Ordner der gewählten Variante übernehmen. Großschiffe sind experimentell. Vor dem Kauf separat speichern, da enge Andockplätze und Sprungtore im Spiel noch nicht getestet sind.
+| Spielmodus | Kopieren und Einfügen | Freelancer Mod Manager |
+|---|---|---|
+| Kampagne | [Story-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-Story-Manual.zip) | [Story-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-Story-FLMM.zip.flmod) |
+| Freies Spiel | [OpenSP-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-OpenSP-Manual.zip) | [OpenSP-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-OpenSP-FLMM.zip.flmod) |
 
-[Marinepatrouillen und Polizeiverstärkung](docs/BALANCING.md#6-verteidigung-der-kernwelten) schützen die vier Hauptwelten und wichtige Militärstandorte. Bei einem Update auch DATA/MISSIONS/ENCOUNTERS und die Systemdateien der gewählten Variante übernehmen.
+### Installation
+
+1. Spiel schließen. Den gesamten HD-Spielordner und die Spielstände unter Dokumente → My Games sichern.
+2. Wähle eine Methode.
+   - **Manuell** – ZIP entpacken. DATA und EXE gemeinsam kopieren und dort einfügen, wo im Spielordner bereits DATA und EXE nebeneinander liegen. Ordner zusammenführen und Dateien ersetzen.
+   - **Alternativ mit FLMM** – In Freelancer Mod Manager den HD-Spielpfad prüfen, die .zip.flmod per Doppelklick öffnen und „Activate“ wählen. Bei Problemen hilft Abschnitt 3B der Anleitung.
+3. HD Edition starten und „Neues Spiel“ wählen. Beim Wechsel zuerst die bisherige Variante in FLMM deaktivieren oder die saubere manuelle Sicherung wiederherstellen. Sonst können offene Tore und der freie Start in der Story bleiben.
+
+### Was ändert sich?
+
+- Liberty, Bretonia, Kusari und Rheinland bieten vergleichbar starke Jäger und Frachter. OpenSP gleicht die Schwierigkeit der Regionen an. Story behält den Kampagnenstart, die Torsperren und die ursprünglichen Auftragsstufen.
+- [Alle 61 Schiffsmodelle im Handel](docs/BALANCING.md#2-schiffshändler-in-sirius) mit Standorten, Kaufleveln und Hüllenpreisen. Nur Gammu verkauft Nomadenschiffe.
+- [Zwölf Marinepatrouillen und zwölf verstärkte Wachzonen](docs/BALANCING.md#6-verteidigung-der-kernwelten) schützen Hauptwelten und Militärstandorte. Waffen, Schilde, Beute und Handelsrouten wurden überarbeitet. Schwere Zufallsmissionen zahlen bis zu 15 % mehr.
+
+**Großschiffe sind experimentell.** Vor dem Kauf separat speichern. Andocken, Sprungtore und Patrouillen in Storymissionen müssen noch im Spiel getestet werden. Die Dateien wurden statisch geprüft. Ein Aktivierungstest in FLMM steht aus.
