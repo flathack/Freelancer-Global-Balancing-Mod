@@ -1,6 +1,6 @@
 # Freelancer Global Balancing Mod · Getting started on Windows
 
-You need a working copy of **Freelancer HD Edition**. Launch it once without this mod, then close the game. If you already play v1.0.0, you can use this guide without reinstalling anything.
+You need a working copy of **Freelancer HD Edition**. Launch it once without this mod, then close the game. If you already play v1.0.0, there is no need to reinstall. Game files are unchanged in v1.0.1, only the FLMM packages were repaired.
 
 ## 1. Which download do I need?
 
@@ -9,7 +9,7 @@ You need a working copy of **Freelancer HD Edition**. Launch it once without thi
 - **Manual.zip** – Install by copying two folders. No mod manager required.
 - **FLMM.zip.flmod** – Install with Freelancer Mod Manager. OpenSP starts on Manhattan with this package.
 
-Open the [GitHub downloads](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0). Download just one game package. For example, choose the file ending in Story-Manual.zip to install the campaign by hand. Skip both “Source code” archives.
+Open the [GitHub downloads](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.1). Download just one game package. For example, choose the file ending in Story-Manual.zip to install the campaign by hand. Skip both “Source code” archives.
 
 ## 2. Find your game and make a backup
 
@@ -76,7 +76,7 @@ Equip your ship and save before travelling to Omicron Gamma. Look in the northea
 
 **I chose Story but went straight to Manhattan.** Restore the clean HD installation. Check whether HD Edition has a separate free-play option enabled. Install Story alone and start a new game.
 
-**FLMM cannot find the mod.** Check that script.xml is exactly one folder below mods. A second nested mod folder prevents detection. See section 3B.
+**FLMM cannot find the mod.** Check that script.xml is exactly one folder below mods. A second nested mod folder prevents detection. See section 3B. The FLMM packages from v1.0.0 do not work with FLMM 1.31. In that case, delete the FL-Global-Balancing-Mod-v1 folder under mods and install the v1.0.1 package.
 
 **The game fails to start or crashes while loading.** Check the folder layout and installation path. Try a new game without other mods. If the problem persists, restore the backup and test HD Edition alone.
 
@@ -84,4 +84,4 @@ Equip your ship and save before travelling to Omicron Gamma. Look in the northea
 
 **My capital ship gets stuck while docking.** Make a separate save before buying a large ship. Reload it if needed and use a smaller ship for tight stations or story missions.
 
-The files have been checked statically. Full in-game testing and FLMM activation testing are still pending.
+The files have been checked statically. Activation and deactivation have been tested with FLMM 1.31. Full in-game testing is still pending.

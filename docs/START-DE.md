@@ -1,6 +1,6 @@
 # Freelancer Global Balancing Mod · Einstieg für Windows
 
-Du brauchst eine funktionierende **Freelancer HD Edition**. Starte sie einmal ohne diese Mod. Schließe dann das Spiel. Wenn du bereits v1.0.0 spielst, brauchst du für die neue Anleitung nichts neu zu installieren.
+Du brauchst eine funktionierende **Freelancer HD Edition**. Starte sie einmal ohne diese Mod. Schließe dann das Spiel. Wenn du bereits v1.0.0 spielst, brauchst du nichts neu zu installieren. Die Spieldaten sind in v1.0.1 unverändert, nur die FLMM-Pakete wurden repariert.
 
 ## 1. Welcher Download passt?
 
@@ -9,7 +9,7 @@ Du brauchst eine funktionierende **Freelancer HD Edition**. Starte sie einmal oh
 - **Manual.zip** – Zum Kopieren und Einfügen. Dafür brauchst du keinen Mod Manager.
 - **FLMM.zip.flmod** – Zum Aktivieren mit dem Freelancer Mod Manager. Die OpenSP-Version startet auf Manhattan.
 
-Öffne die [Downloads auf GitHub](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0). Lade genau ein Spielpaket herunter. Für die Kampagne per Kopieren wählst du zum Beispiel die Datei mit der Endung Story-Manual.zip. Die beiden „Source code“-Archive enthalten das gesamte Projekt.
+Öffne die [Downloads auf GitHub](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.1). Lade genau ein Spielpaket herunter. Für die Kampagne per Kopieren wählst du zum Beispiel die Datei mit der Endung Story-Manual.zip. Die beiden „Source code“-Archive enthalten das gesamte Projekt.
 
 ## 2. Spielordner finden und sichern
 
@@ -76,7 +76,7 @@ Reise gut ausgerüstet nach Omikron Gamma. Suche im Nordosten des Systems nach d
 
 **Ich habe Story gewählt und lande trotzdem direkt auf Manhattan.** Stelle die saubere HD-Version wieder her. Prüfe auch, ob in der HD-Installation ein eigener Modus ohne Kampagne aktiv ist. Installiere nur Story und beginne neu.
 
-**FLMM zeigt die Mod nicht an.** Prüfe, ob script.xml genau eine Ordnerebene unter mods liegt. Ein doppelt verschachtelter Mod-Ordner verhindert die Erkennung. Siehe Abschnitt 3B.
+**FLMM zeigt die Mod nicht an.** Prüfe, ob script.xml genau eine Ordnerebene unter mods liegt. Ein doppelt verschachtelter Mod-Ordner verhindert die Erkennung. Siehe Abschnitt 3B. Die FLMM-Pakete aus v1.0.0 funktionieren mit FLMM 1.31 nicht. Lösche in diesem Fall den Ordner FL-Global-Balancing-Mod-v1 unter mods und installiere das Paket aus v1.0.1.
 
 **Das Spiel startet nicht oder stürzt beim Laden ab.** Prüfe zuerst die Ordnerstruktur und die gewählte Installation. Teste ein neues Spiel ohne andere Mods. Falls das Problem bleibt, stelle die Sicherung wieder her und teste die HD Edition allein.
 
@@ -84,4 +84,4 @@ Reise gut ausgerüstet nach Omikron Gamma. Suche im Nordosten des Systems nach d
 
 **Mein Großschiff steckt beim Andocken fest.** Die Originalmodelle sind sehr groß. Speichere vor dem Kauf in einem eigenen Spielstand. Lade ihn bei Problemen und nutze für enge Stationen oder Storymissionen ein kleineres Schiff.
 
-Die Dateien wurden technisch geprüft. Ein vollständiger Spieltest und ein Aktivierungstest in FLMM stehen aus.
+Die Dateien wurden technisch geprüft. Aktivieren und Deaktivieren wurden mit FLMM 1.31 getestet. Ein vollständiger Spieltest steht aus.

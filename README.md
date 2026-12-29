@@ -1,17 +1,17 @@
 # Freelancer Global Balancing Mod
 
-[English](README.en.md) · [GitHub Release v1.0.0](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.0) · [ModDB](https://www.moddb.com/mods/freelancer-global-balancing-mod) · [Nexus Mods](https://www.nexusmods.com/freelancer/mods/39)
+[English](README.en.md) · [GitHub Release v1.0.1](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/tag/v1.0.1) · [ModDB](https://www.moddb.com/mods/freelancer-global-balancing-mod) · [Nexus Mods](https://www.nexusmods.com/freelancer/mods/39)
 
 Für **Freelancer HD Edition**. Wenn du zum ersten Mal spielst, wähle **Story-Manual.zip**. Damit spielst du die Kampagne ohne Mod Manager. Für freies Spiel mit vier Startwelten zur Auswahl nimm **OpenSP-Manual.zip**.
 
-[Installation, Einstieg und häufige Fragen](docs/START-DE.md) · [Anleitung als TXT](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/HIER_ZUERST_LESEN.txt)
+[Installation, Einstieg und häufige Fragen](docs/START-DE.md) · [Anleitung als TXT](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.1/HIER_ZUERST_LESEN.txt)
 
 Wähle **ein Paket** aus der Tabelle. Die „Source code“-Archive kannst du überspringen.
 
 | Spielmodus | Kopieren und Einfügen | Freelancer Mod Manager |
 |---|---|---|
-| Kampagne | [Story-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-Story-Manual.zip) | [Story-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-Story-FLMM.zip.flmod) |
-| Freies Spiel | [OpenSP-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-OpenSP-Manual.zip) | [OpenSP-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.0/FL-Global-Balancing-Mod-v1.0.0-OpenSP-FLMM.zip.flmod) |
+| Kampagne | [Story-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.1/FL-Global-Balancing-Mod-v1.0.1-Story-Manual.zip) | [Story-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.1/FL-Global-Balancing-Mod-v1.0.1-Story-FLMM.zip.flmod) |
+| Freies Spiel | [OpenSP-Manual.zip](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.1/FL-Global-Balancing-Mod-v1.0.1-OpenSP-Manual.zip) | [OpenSP-FLMM.zip.flmod](https://github.com/flathack/Freelancer-Global-Balancing-Mod/releases/download/v1.0.1/FL-Global-Balancing-Mod-v1.0.1-OpenSP-FLMM.zip.flmod) |
 
 ### Installation
 
@@ -27,4 +27,4 @@ Wähle **ein Paket** aus der Tabelle. Die „Source code“-Archive kannst du ü
 - [Alle 61 Schiffsmodelle im Handel](docs/BALANCING.md#2-schiffshändler-in-sirius) mit Standorten, Kaufleveln und Hüllenpreisen. Nur Gammu verkauft Nomadenschiffe.
 - [Zwölf Marinepatrouillen und zwölf verstärkte Wachzonen](docs/BALANCING.md#6-verteidigung-der-kernwelten) schützen Hauptwelten und Militärstandorte. Waffen, Schilde, Beute und Handelsrouten wurden überarbeitet. Schwere Zufallsmissionen zahlen bis zu 15 % mehr.
 
-**Großschiffe sind experimentell.** Vor dem Kauf separat speichern. Andocken, Sprungtore und Patrouillen in Storymissionen müssen noch im Spiel getestet werden. Die Dateien wurden statisch geprüft. Ein Aktivierungstest in FLMM steht aus.
+**Großschiffe sind experimentell.** Vor dem Kauf separat speichern. Andocken, Sprungtore und Patrouillen in Storymissionen müssen noch im Spiel getestet werden. Die Dateien wurden statisch geprüft. Aktivieren und Deaktivieren wurden mit FLMM 1.31 getestet.
